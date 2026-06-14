@@ -34,6 +34,7 @@ export const Sidebar = () => {
           <h2 className="text-xl font-bold text-primary-700">Sulazi Academy</h2>
           <button onClick={toggleSidebar} className="md:hidden text-gray-500"><X className="w-5 h-5" /></button>
         </div>
+        
         <nav className="mt-6">
           {navItems.map((item) => {
             const isActive = location.pathname === item.path;
@@ -49,6 +50,9 @@ export const Sidebar = () => {
               </Link>
             );
           })}
+          <Link to="/" className="flex items-center gap-3 px-4 py-3 mx-2 rounded-lg text-gray-600 hover:bg-gray-100 mt-6">
+  ← Back to Public Site
+</Link>
         </nav>
       </aside>
     </>
